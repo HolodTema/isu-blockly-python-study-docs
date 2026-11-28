@@ -1,0 +1,96 @@
+/* src/css/custom.css */
+
+/* ─── Светлая тема ───────────────────────────────── */
+:root {
+  /* Зелёная палитра на основе #07830a */
+  --ifm-color-primary: #07830a;
+  --ifm-color-primary-dark: #067609;
+  --ifm-color-primary-darker: #066c08;
+  --ifm-color-primary-darkest: #055c07;
+  --ifm-color-primary-light: #08900b;
+  --ifm-color-primary-lighter: #0a9e0d;
+  --ifm-color-primary-lightest: #0bab0e;
+
+  /* Наши фирменные цвета */
+  --cc-main-green: #07830a;
+  --cc-dark-green: #066c08;
+  --cc-hover: cornflowerblue;
+
+  /* Навбар — как в основном CodeChef */
+  --ifm-navbar-background-color: var(--cc-main-green);
+  --ifm-navbar-link-color: #ffffff;
+  --ifm-navbar-link-hover-color: var(--cc-hover);
+
+  /* Подсветка строк кода */
+  --docusaurus-highlighted-code-line-bg: rgba(7, 131, 10, 0.15);
+}
+
+/* ─── Тёмная тема ────────────────────────────────── */
+[data-theme='dark'] {
+  /* В тёмной теме палитра смещается на оттенок светлее */
+  --ifm-color-primary: #0a9e0d;
+  --ifm-color-primary-dark: #08900b;
+  --ifm-color-primary-darker: #07830a;
+  --ifm-color-primary-darkest: #066c08;
+  --ifm-color-primary-light: #0bab0e;
+  --ifm-color-primary-lighter: #14c018;
+  --ifm-color-primary-lightest: #2dd631;
+
+  /* Фоны как у CodeMirror / панелей CodeChef */
+  --ifm-background-color: #1e1e1e;
+  --ifm-background-surface-color: #2a2a2a;
+
+  /* Навбар остаётся зелёным, текст — белым */
+  --ifm-navbar-background-color: var(--cc-main-green);
+  --ifm-navbar-link-color: #ffffff;
+  --ifm-navbar-link-hover-color: var(--cc-hover);
+
+  --docusaurus-highlighted-code-line-bg: rgba(10, 158, 13, 0.25);
+}
+
+/* ─── Навбар ─────────────────────────────────────── */
+.navbar__link:hover,
+.navbar__link--active {
+  color: var(--cc-hover) !important;
+}
+
+/* Иконка переключения темы — белая на зелёном */
+.navbar__items--right .clean-btn {
+  color: #ffffff;
+}
+
+.navbar__items--right .clean-btn:hover {
+  color: var(--cc-hover);
+}
+
+/* Мобильный бургер */
+.navbar__toggle {
+  color: #ffffff;
+}
+
+/* ─── Ссылки в тексте статьи ─────────────────────── */
+.markdown a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.markdown a:hover {
+  border-bottom-color: currentColor;
+}
+
+/* ─── Кнопки ─────────────────────────────────────── */
+.button--primary {
+  background-color: var(--cc-main-green);
+  border-color: var(--cc-main-green);
+}
+
+.button--primary:hover {
+  background-color: var(--cc-dark-green);
+  border-color: var(--cc-dark-green);
+}
+
+/* Уменьшаем размер заголовка H1 в статьях */
+.markdown h1 {
+  font-size: 2rem; /* или любое другое значение, например 1.75rem */
+}
