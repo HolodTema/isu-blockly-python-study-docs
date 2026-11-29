@@ -20,3 +20,17 @@ HTML, CSS, JS, markdown
 
 Docusaurus to convert markdown articles into beautiful static website.
 
+## Build
+
+On Ubuntu or Debian, install the PDF build tools once:
+
+```sh
+make setup
+```
+
+Build all lessons into one PDF at `build/manual.pdf`:
+
+```sh
+make pdf
+```
+
